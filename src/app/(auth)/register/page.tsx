@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 export default function RegisterPage() {
   return (
-    <div className="grid gap-6 max-w-xl mx-auto p-4">
+    <div className="grid gap-6 w-full max-w-xl mx-auto p-4">
       {/* Back button */}
       <div className="-ml-4">
         <Button
