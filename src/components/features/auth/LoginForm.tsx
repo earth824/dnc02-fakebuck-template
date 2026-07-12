@@ -8,11 +8,11 @@ export default function LoginForm() {
     <form>
       <FieldGroup className="gap-4">
         <Field className="gap-1">
-          <FieldLabel>First name</FieldLabel>
+          <FieldLabel>Email address</FieldLabel>
           <Input placeholder="Email address" />
         </Field>
         <Field className="gap-1">
-          <FieldLabel>Last name</FieldLabel>
+          <FieldLabel>Password</FieldLabel>
           <Input placeholder="Password" />
         </Field>
         <Field>
