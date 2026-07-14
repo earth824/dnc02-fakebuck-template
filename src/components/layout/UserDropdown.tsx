@@ -17,7 +17,7 @@ export default function UserDropdown() {
         render={
           <button>
             <Avatar className="size-10">
-              <AvatarImage src="/profile.png" alt="User" />
+              <AvatarImage src="/user.svg" alt="User" />
             </Avatar>
           </button>
         }
@@ -31,7 +31,7 @@ export default function UserDropdown() {
           render={
             <Link href="/profile">
               <Avatar className="size-9">
-                <AvatarImage src="/profile.png" alt="User" />
+                <AvatarImage src="/user.svg" alt="User" />
               </Avatar>
               <div>
                 <p className="font-semibold text-sm">Your Name</p>

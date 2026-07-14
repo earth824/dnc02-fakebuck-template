@@ -13,12 +13,12 @@ const FRIEND_NAVIGATION_ITEMS = [
   {
     icon: UserCheck,
     label: 'Friend Request',
-    href: '/friends/requests/received'
+    href: '/friends/requests/incoming'
   },
   {
     icon: UserX,
     label: 'Sent Requests',
-    href: '/friends/requests/sent'
+    href: '/friends/requests/outgoing'
   },
   {
     icon: UserPlus,
