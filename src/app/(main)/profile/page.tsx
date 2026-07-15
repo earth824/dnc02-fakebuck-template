@@ -1,3 +1,5 @@
+import ProfileHeader from '@/components/features/profile/ProfileHeader';
+
 export default function ProfilePage() {
-  return <>Profile Page</>;
+  return <ProfileHeader />;
 }
